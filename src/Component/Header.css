@@ -1,0 +1,105 @@
+/* ================================
+   Navbar Container
+================================ */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #123644;
+  padding: 15px 30px;
+  color: white;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* ================================
+   Logo Section
+================================ */
+.logo h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: white;
+}
+
+/* ================================
+   Navigation Menu
+================================ */
+.nav-menu {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-item {
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-item:hover {
+  color: #e0f7f8;
+  border-bottom: 2px solid white;
+  padding-bottom: 2px;
+}
+
+/* ================================
+   Right Buttons
+================================ */
+.nav-right {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: 2px solid white;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+  color: white;
+}
+
+/* Login Button */
+.login-btn {
+  background-color: transparent;
+}
+
+.login-btn:hover {
+  background-color: white;
+  color: #4f8a8b;
+}
+
+/* Register Button */
+.register-btn {
+  background-color: white;
+  color: #4f8a8b;
+}
+
+.register-btn:hover {
+  background-color: #dffefe;
+}
+
+/* ================================
+   Responsive Design (Mobile)
+================================ */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+    gap: 10px;
+  }
+
+  .nav-menu {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .nav-right {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}

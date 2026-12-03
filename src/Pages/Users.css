@@ -1,0 +1,52 @@
+
+/* Users Container */
+.users-container {
+  padding: 20px;
+}
+
+.users-container h2 {
+  margin-bottom: 20px;
+}
+
+/* Table Style */
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Table Head */
+.user-table thead {
+  background-color: #0b7dda;
+  color: white;
+}
+
+.user-table th, 
+.user-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.user-table tr:hover {
+  background-color: #f5f5f5;
+}
+
+/* Action Button */
+.block-btn {
+  padding: 7px 12px;
+  background: #d9534f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.block-btn:hover {
+  background: #c9302c;
+}

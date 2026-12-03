@@ -1,0 +1,96 @@
+.about-container {
+  font-family: Arial, sans-serif;
+}
+
+/* Hero Banner */
+.about-hero {
+  background-image: url("https://i.pinimg.com/1200x/21/3b/b8/213bb8895993d9d1c0cd42127b09666d.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 200px 20px;
+  margin-top: 20px;
+  text-align: center;
+  color: black;
+}
+
+.about-hero h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.about-hero p {
+  font-size: 20px;
+}
+
+/* Section Styling */
+.about-section, .mission-section, .why-section, .team-section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.about-section h2, .mission-section h2, .why-section h2, .team-section h2 {
+  margin-bottom: 20px;
+  font-size: 30px;
+}
+
+/* Why Choose Us */
+.why-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.why-card {
+  width: 250px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.why-card img {
+  width: 70px;
+  margin-bottom: 15px;
+}
+
+.why-card h3 {
+  margin-bottom: 10px;
+}
+
+/* Team Section */
+.team-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.team-card {
+  width: 230px;
+  text-align: center;
+}
+
+.team-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.team-card h3 {
+  margin: 10px 0 5px 0;
+}
+
+.team-card p {
+  color: #555;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-hero h1 { font-size: 36px; }
+  .about-hero p { font-size: 16px; }
+}

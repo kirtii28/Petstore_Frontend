@@ -1,0 +1,247 @@
+
+.usernavbar {
+  /* width: 100%; */
+  padding: 18px 40px;
+  background: #4e8587;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.userlogo {
+  font-size: 26px;
+  color: white;
+  font-weight: bold;
+}
+
+.usernav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.usernav li a {
+  color: white;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.usernav li a:hover {
+  text-decoration: underline;
+}
+
+.logout-btn {
+  background: #ff5b5b;
+  border: none;
+  padding: 7px 15px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.logout-btn:hover {
+  background: #d63030;
+}
+
+
+/* ================= HERO SECTION =================== */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 80px;
+  background: white;
+}
+
+.hero-content {
+  max-width: 500px;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.hero-content p {
+  margin: 20px 0;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.adopt-btn {
+  padding: 10px 20px;
+  background: #ffc107;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+/* ================= ACTION BOXES =================== */
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 50px 0;
+}
+
+.action-card {
+  width: 200px;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  font-size: 18px;
+}
+
+.action-card span {
+  font-size: 40px;
+}
+
+
+
+.pets-section {
+  padding: 40px 80px;
+  text-align: center;
+}
+
+.pet-grid {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.pet-card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.pet-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.more-btn {
+  margin-top: 20px;
+  padding: 10px 25px;
+  border: none;
+  background: black;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+
+.stats-section {
+  padding: 50px 80px;
+  background: #f8f8f8;
+  text-align: center;
+}
+
+.stats-grid {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.stat-item {
+  width: 160px;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.stat-item img {
+  width: 50px;
+}
+
+.stat-item h3 {
+  margin: 10px 0;
+  font-size: 28px;
+}
+
+
+.pet-img {
+  width: 100%;
+  height: 150px;               /* FIXED IMAGE HEIGHT */
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.pet-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  text-align: center;
+  height: 380px;              /* FIXED CARD HEIGHT */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  overflow: hidden;
+}
+
+.pet-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.pet-card h3 {
+  margin: 5px 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.pet-card p {
+  margin: 3px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+/* Price */
+.price {
+  font-size: 18px;
+  color: #0b7dda;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+
+
+
+.pets-container {
+  width: 100%;
+  padding: 20px;
+  /* background-color: #4e8587; */
+  background-image: linear-gradient(to left,#4e8587 , white , #4e8587);
+}
+
+.pets-container h2 {
+  margin-bottom: 20px;
+}
+
+/* Responsive Grid */
+.pet-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 35px;
+}
+
+i{
+  font-size: 25px;
+}
